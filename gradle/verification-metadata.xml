@@ -10,8 +10,8 @@
       </trusted-artifacts>
    </configuration>
    <components>
-      <component group="dev.codeblvd" name="shooter-grader-cpp" version="0.1.0">
-         <artifact name="shooter-grader-cpp-0.1.0-linuxx86-64.zip"><sha256 value="2dfa06007f1d7dac5b7668610e872df765d576171ddcaa5166a151335f0f8fd2"/></artifact>
+      <component group="dev.codeblvd" name="shooter-grader-cpp" version="0.1.1">
+         <artifact name="shooter-grader-cpp-0.1.1-linuxx86-64.zip"><sha256 value="31ac7a40013928806ed714464325cf251766ac789e61962911c8eb1d99c8ef12"/></artifact>
       </component>
    </components>
 </verification-metadata>
